@@ -1,0 +1,11 @@
+vast.ai
+https://cloud.vast.ai/
+
+runpod.io
+https://console.runpod.io/
+
+uv (python)
+https://docs.astral.sh/uv/getting-started/installation/
+
+cyberduck
+https://cyberduck.io/
